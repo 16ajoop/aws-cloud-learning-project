@@ -154,6 +154,20 @@ Successfully accessed the deployed webpage through the EC2 public IPv4 address u
 
 Screenshots documenting the EC2 setup, SSH connection, Linux command practice, Apache installation, security group configuration, and successful webpage deployment are available in the `screenshots/` directory.
 
+## EC2 Instance Naming Conventions
+> Family letter represents category( M, C, R, etc...)
+- M = Multi-Purpose or Medium
+- C = Compute Optimized, CPU or Compute
+- R = Memory Optimized, RAM
+- T = Burstable , Turbo or Tiny
+- P = Accelerated (GPU), Picture or Parallel Processing
+
+> Generation number represents hardware generation
+> Suffix letters indicate CPU & Features(g, a, i, d, n, etc...) represents which kind of chip is powering the instance.
+- G = GRAVITON
+- A = AMD
+- I = INTEL
+  
 ## Key Concepts Learned
 
 - EC2 instances and virtual machines
