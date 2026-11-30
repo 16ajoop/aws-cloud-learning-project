@@ -156,18 +156,23 @@ Screenshots documenting the EC2 setup, SSH connection, Linux command practice, A
 
 ## EC2 Instance Naming Conventions
 > Family letter represents category( M, C, R, etc...)
-- M = Multi-Purpose or Medium
-- C = Compute Optimized, CPU or Compute
-- R = Memory Optimized, RAM
-- T = Burstable , Turbo or Tiny
+- M = Multi-Purpose or Medium, balanced CPU, Memory, Networking
+- C = Compute Optimized, CPU. High Compute - High vCPU to Memory Ratio. Compute heavy use cases (batch processing, High Performance Computing, ML inference, etc)
+- R & X, U = Memory Optimized, RAM. Large memory to vCPU ratio for memory-bound workloads
+- T = Burstable ,cost-efficient or low average usage, Turbo or Tiny
 - P = Accelerated (GPU), Picture or Parallel Processing
 
 > Generation number represents hardware generation
+
 > Suffix letters indicate CPU & Features(g, a, i, d, n, etc...) represents which kind of chip is powering the instance.
 - G = GRAVITON
 - A = AMD
 - I = INTEL
-  
+
+> Size(large, xlarge...48xlarge) represent vCPU/memory scale
+
+    eg: m8g.4xlarge
+    
 ## Key Concepts Learned
 
 - EC2 instances and virtual machines
