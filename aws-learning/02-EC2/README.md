@@ -172,7 +172,18 @@ Screenshots documenting the EC2 setup, SSH connection, Linux command practice, A
 > Size(large, xlarge...48xlarge) represent vCPU/memory scale
 
     eg: m8g.4xlarge
-    
+
+### Storage Optimized Instances (I, D & H Families)
+- I Family: For Low latency DBs and Analytics (High IOPS NVMe [Input/Output Operations Per Second, Non-Volatile Memory Express]storage)
+- D Family: Massive HDD storage density for big data and data lakes
+- H Family: High disk throughput(HDD) and balanced compute/memory
+- Ephemeral local storage (data is not retained on instance stop)
+
+      NOTE Ensure data is backed up or replicated to durable storage
+### Accelerated Computing Instances
+- P & G Family: GPU instances for graphics and compute acceleration
+- ML accelerators: Inferentia (Inf2) & Tranium (Trn1) for AI workloads --both designed by AWS
+- F Family: Field-Programmable Gate Arrays (FPGA) instances  for custom hardware acceleration - by AWS
 ## Key Concepts Learned
 
 - EC2 instances and virtual machines
